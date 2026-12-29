@@ -33,6 +33,6 @@ Only the game team and the AI tool above. We never sell your data or give it to 
 
 ## Changing or deleting your data
 
-Ask a Moderator or Developer in the server, or send the bot a private message, and we will correct or delete what we keep about you. You can also delete your own posts at any time.
+Ask a Moderator or Developer in the server, or make a post in #help, and we will correct or delete what we keep about you. You can also delete your own posts at any time.
 
 If this page changes, we will update the date at the top.
